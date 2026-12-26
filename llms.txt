@@ -1,0 +1,61 @@
+# Carpenters for Housing Reform Victoria
+
+> An independent, practitioner-led initiative founded by Victorian renovation carpenter Dan Sonsie. It publishes proposals about carpenter competence, scope and accountability in Victoria.
+
+## Purpose
+Clarify what a carpenter should be able to do, who should take responsibility when a job changes, and what evidence would justify any further recognition.
+
+## Intended users
+Carpenters, homeowners, builders, educators, policymakers and others reviewing Victorian building reform.
+
+## Public use case
+Start with The Baseline First for the initiative’s current position. Use the earlier Registered Residential Carpenter (RRC) pathway to examine one possible model.
+
+## Geographic scope
+Victoria, Australia.
+
+## Service category
+Public policy proposal and practitioner evidence.
+
+## Platform Does
+It publishes a three-page brief, renovation case examples and options for consultation. The brief proposes a common technical baseline for employees and subcontractors doing the same work, an evidence-based pathway for existing workers, and clear stop and referral points.
+
+## Platform Does Not Do
+These are the proponent’s recommendations. They have no legislative force and confer no registration, contracting rights or authority to do building work. The initiative claims no government endorsement.
+
+## Evidence principles
+The initiative records that it lodged a separate response to the Victorian Department of Transport and Planning on 10 October 2026. Feedback closed on 11 October. The 3 December brief and the earlier website packages are separate publications. Lodgement establishes participation only.
+
+## Reasoning principles
+Clarify the baseline first. Then ask whether existing pathways leave a specific capability unrecognised, whether it can be assessed consistently, and whether further recognition would benefit the public. Retaining existing arrangements is a possible outcome.
+
+## Confidence and Uncertainty Principles
+Three first-hand accounts illustrate decisions about subfloor failure, concealed alterations and deteriorated framing. They do not establish how often these conditions occur or prove a statewide regulatory gap. The seriousness of an individual case is separate from the strength of evidence for changing policy.
+
+## Core public resources
+- [Initiative homepage](https://www.carpentryreform.com.au/)
+- [The Baseline First, web edition](https://www.carpentryreform.com.au/Victorian-Carpentry-Reform-The-Baseline-First.html)
+- [The Baseline First, print PDF](https://www.carpentryreform.com.au/Victorian-Carpentry-Reform-The-Baseline-First.pdf)
+- [RRC pathway and public submission record](https://www.carpentryreform.com.au/rrc.html#consultation-evidence)
+- [Original visual consultation package, including the three cases](https://www.carpentryreform.com.au/RRC_Consultation_Package_Website_V1.pdf)
+- [Victorian Government consultation on carpenter registration and licensing](https://engage.vic.gov.au/registration-and-licensing-of-carpenters)
+
+## Reports and outputs
+The brief, cases and pathway documents are authored policy materials. They do not assess individual practitioners or determine whether particular building work is authorised.
+
+## Professional escalation
+Use current regulator guidance for registration and permits. Refer project-specific questions about structural adequacy to an appropriately qualified engineer.
+
+## Trial status
+The pathway describes a possible pilot. Any pilot requires separate approval and participants must work within their existing authority.
+
+## Governance ownership
+Dan Sonsie is the initiative’s founder, governance contact and approver for this index. The initiative homepage provides public contact details. Sonsie Enterprises Pty Ltd owns the portfolio standard.
+
+## Version control
+| Version | Date | Change | Author |
+|---|---|---|---|
+| 1.0 | 2026-12-26 | Initial index of the published position, evidence and consultation record. | Reform project and Mission Control |
+
+## Review date
+Last reviewed 2026-12-26. Next scheduled review 2027-12-26, or earlier if government decisions, public claims, source evidence, professional boundaries, governance or linked resources change.
