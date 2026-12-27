@@ -50,7 +50,7 @@ Use current regulator guidance for registration and permits. Refer project-speci
 The pathway describes a possible pilot. Any pilot requires separate approval and participants must work within their existing authority.
 
 ## Governance ownership
-Dan Sonsie is the initiative’s founder, governance contact and approver for this index. The initiative homepage provides public contact details. Sonsie Enterprises Pty Ltd owns the portfolio standard.
+Dan Sonsie is the initiative’s founder, governance contact and approver for this index. The initiative homepage provides public contact details. Sonsie Enterprises Pty Ltd is the nominated owner of the portfolio standard; this is a governance designation, not an independently verified legal conclusion.
 
 ## Version control
 | Version | Date | Change | Author |
